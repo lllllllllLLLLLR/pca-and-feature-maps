@@ -1,8 +1,8 @@
-# Regression, PCA & Kernels from Scratch
+# Linear regression, PCA and kernel features
 
-Hands-on notebook solutions for the **Fundamentals of Pattern Recognition & Machine Learning (FPML)** course (M1). Linear regression from scratch, PCA from scratch, kernel feature maps, and the bias–variance / overfitting trade-off.
+Implement regression and principal component analysis directly, then explore how feature maps change a model’s capacity. The notebooks connect dimensionality reduction and nonlinear fitting to the risk of overfitting.
 
-## Highlights
+## What’s inside
 - **Linear regression from scratch** — batch gradient descent on 1D data, generalised to `d` dimensions, and 3rd-order polynomial fitting with visualised loss contours.
 - **PCA from scratch** — eigendecomposition of the covariance matrix, projection / reconstruction, and an overfitting demo on synthetic moons.
 - **Kernel feature maps** — explicit feature-map construction (`make_moons`) and 3D visualisation of the mapped space.
@@ -27,6 +27,5 @@ class4/
 ```
 
 ## Notes
-- Coursework / lab exercises for the FPML M1 course at Université Paris-Saclay.
 - `TP4.2` imports a helper module `TP4_helper_function_dont_look` that was provided by the instructor and is intentionally not redistributed; the notebook still runs up to the cells that call it.
 - CLASS2 and CLASS5 TPs were PDF-only (no code submitted); the examination folder contains only past exam PDFs.
