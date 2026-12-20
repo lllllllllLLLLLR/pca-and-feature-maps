@@ -2,6 +2,17 @@
 
 Implement regression and principal component analysis directly, then explore how feature maps change a model’s capacity. The notebooks connect dimensionality reduction and nonlinear fitting to the risk of overfitting.
 
+## Feature maps on generated data
+
+[Feature maps](class4/TP4.2-FeatureMaps.ipynb) runs without the missing instructor helper. The replacement generates a radial signal with Gaussian noise. It uses 200 training points and 1,000 independently generated test points. These results belong to the new synthetic example.
+
+| Representation | Classification accuracy | Regression MSE |
+|---|---:|---:|
+| Linear | 43.6% | 0.18216 |
+| Quadratic | 98.4% | 0.00260 |
+
+The quadratic map explicitly contains the squared terms used to generate the target. The notebook checks gradient descent against a least-squares solution and plots learning curves. A separate two-moons example fits the scaler on the training partition only.
+
 ## What’s inside
 - **Linear regression from scratch** — batch gradient descent on 1D data, generalised to `d` dimensions, and 3rd-order polynomial fitting with visualised loss contours.
 - **PCA from scratch** — eigendecomposition of the covariance matrix, projection / reconstruction, and an overfitting demo on synthetic moons.
@@ -25,7 +36,3 @@ class4/
   TP4.1-PCA-from-scratch+overfitting.ipynb
   TP4.2-FeatureMaps.ipynb
 ```
-
-## Notes
-- `TP4.2` imports a helper module `TP4_helper_function_dont_look` that was provided by the instructor and is intentionally not redistributed; the notebook still runs up to the cells that call it.
-- CLASS2 and CLASS5 TPs were PDF-only (no code submitted); the examination folder contains only past exam PDFs.
