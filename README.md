@@ -1,6 +1,16 @@
-# Linear regression, PCA and kernel features
+# PCA and Nonlinear Feature Maps
 
 Implement regression and principal component analysis directly, then explore how feature maps change a model’s capacity. The notebooks connect dimensionality reduction and nonlinear fitting to the risk of overfitting.
+
+[Open the rank selection experiment](class4/TP4.1-PCA-from-scratch%2Boverfitting.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Nov – Dec 2025 source files · GitHub, Oct 2026
+
+![Rank selection → Fit PCA on train → Project splits → Validate 8 ranks → Test once](docs/figures/method.svg)
+
+## What to check
+
+The 95% variance threshold gave 28 components. Validation selected 32 among eight candidates, but 28 was outside that grid. A direct comparison needs a run at 28.
+
+Run the linked PCA notebook in order. It loads the bundled scikit-learn digits dataset and uses seed 42.
 
 ## Feature maps on generated data
 
