@@ -13,9 +13,15 @@ Implement regression and principal component analysis directly, then explore how
 
 The quadratic map explicitly contains the squared terms used to generate the target. The notebook checks gradient descent against a least-squares solution and plots learning curves. A separate two-moons example fits the scaler on the training partition only.
 
+## Choosing the dimension of a digit classifier
+
+[The PCA experiment](class4/TP4.1-PCA-from-scratch+overfitting.ipynb) fits the mean and covariance on 1,077 training images. Preserving 95% of training variance took **28 components**. Classification gave a different selection criterion. Among eight candidate ranks, **32** gave the highest SVM validation accuracy on 360 images, with ties resolved in favor of the smaller rank. The selected model classified **356 of 360** held-out digits correctly (98.89%). This single split uses scikit-learn digits and seed 42. The notebook checks full-rank reconstruction and plots validation accuracy alongside training accuracy.
+
+The [multivariate regression experiment](class1/TP1.2-%28Bonus%29-LinReg-d-dimensional.ipynb) compares gradient descent with NumPy least squares on simulated data. The intercept column is fixed at one. A feature-dependent step size keeps updates stable.
+
 ## What’s inside
 - **Linear regression from scratch** — batch gradient descent on 1D data, generalised to `d` dimensions, and 3rd-order polynomial fitting with visualised loss contours.
-- **PCA from scratch** — eigendecomposition of the covariance matrix, projection / reconstruction, and an overfitting demo on synthetic moons.
+- **PCA from scratch** — eigendecomposition of the covariance matrix, projection / reconstruction, and rank selection on handwritten digits.
 - **Kernel feature maps** — explicit feature-map construction (`make_moons`) and 3D visualisation of the mapped space.
 - All plots hand-rolled with `matplotlib`; no ML framework wrappers in the core derivation cells.
 
